@@ -1,0 +1,17 @@
+streamlit
+openai
+python-dotenv
+#==========================
+presidio-analyzer       # Detects Personally Identifiable Information (PII) in text.
+presidio-anonymizer     # Masks or anonymizes detected sensitive information.
+spacy                   # Provides NLP and Named Entity Recognition (NER) capabilities.
+#"spaCy is an NLP library that helps us understand text and identify entities like 
+#names and locations. Microsoft Presidio uses spaCy along with other recognizers 
+#to identify sensitive information, and then its anonymizer masks that information 
+#before we send the input to the LLM."
+
+pydantic                # Validates user inputs, LLM outputs, and tool arguments using schemas.
+                        # we use Pydantic to implement input guardrails, but Pydantic itself is not 
+                        # a guardrails framework like: Guardrails AI, NVIDIA NeMo Guardrails, 
+                        # LLM Guard, Meta Llama Guard, Amazon Bedrock Guardrails, Azure AI Content Safety
+cryptography            # Encrypts sensitive data and protects confidential information.
